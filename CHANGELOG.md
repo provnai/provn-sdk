@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+- **Rust/WASM**: Updated pinned `serde_json` to 1.0.157 to address current RustSec advisories.
+- **Rust**: Updated pinned `rand` to 0.8.6 to pick up its published unsoundness fix.
+
 ### Fixed
 - **Python**: `verify_claim` now distinguishes malformed input from cryptographic failure. Malformed payloads raise `MalformedClaimError`; invalid signatures return `False`.
 - **Python**: Signing now reuses the validated claim constructor, keeping validation behavior aligned with the Rust core.
