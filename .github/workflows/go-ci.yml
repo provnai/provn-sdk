@@ -12,6 +12,9 @@ on:
       - 'go/**'
       - 'spec/**'
 
+permissions:
+  contents: read
+
 jobs:
   test:
     name: Test

@@ -17,6 +17,9 @@ on:
       - 'spec/**'
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   test-vectors:
     name: Test Vectors
