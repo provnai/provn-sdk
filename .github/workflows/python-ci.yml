@@ -12,6 +12,9 @@ on:
       - 'python/**'
       - 'spec/**'
 
+permissions:
+  contents: read
+
 jobs:
   test:
     name: Test
