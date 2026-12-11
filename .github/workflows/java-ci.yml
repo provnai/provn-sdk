@@ -12,6 +12,9 @@ on:
       - 'java/**'
       - 'spec/**'
 
+permissions:
+  contents: read
+
 jobs:
   test:
     name: Test
